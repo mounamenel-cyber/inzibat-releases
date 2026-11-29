@@ -1,11 +1,11 @@
 {
   "appId": "com.inzibat.app",
-  "versionName": "1.0.62",
-  "versionCode": 62,
+  "versionName": "1.0.64",
+  "versionCode": 64,
   "mandatory": false,
-  "releaseNotes": "إتاحة المكتبة والبرامج دون تسجيل الدخول.",
-  "downloadUrl": "https://github.com/mounamenel-cyber/inzibat-releases/releases/download/v1.0.62/app-release.apk",
-  "sha256": "7776c6c2a0a01542f613c4e3fbdd9e0b8ae09816fb926e41dbe6e13fa412b198",
-  "fileSize": 3205514,
-  "publishedAt": "2026-11-29T19:46:13Z"
+  "releaseNotes": "إصدار جديد من انضباط.",
+  "downloadUrl": "https://github.com/mounamenel-cyber/inzibat-releases/releases/download/v1.0.64/app-release.apk",
+  "sha256": "408e3b8a78561e23d147d23f8f2d9cc829d71b1429de58754eb9181716ddc436",
+  "fileSize": 3205738,
+  "publishedAt": "2026-11-29T19:53:52Z"
 }
