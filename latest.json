@@ -1,11 +1,11 @@
 {
   "appId": "com.inzibat.app",
-  "versionName": "1.0.140",
-  "versionCode": 140,
+  "versionName": "1.0.144",
+  "versionCode": 144,
   "mandatory": false,
   "releaseNotes": "إصدار جديد من انضباط.",
-  "downloadUrl": "https://github.com/mounamenel-cyber/inzibat-releases/releases/download/v1.0.140/app-release.apk",
-  "sha256": "df946baadba6eb77faee879980083727a96ddbe71f820b65c24da325ac5cdbb4",
-  "fileSize": 4570488,
-  "publishedAt": "2026-12-16T20:24:34Z"
+  "downloadUrl": "https://github.com/mounamenel-cyber/inzibat-releases/releases/download/v1.0.144/app-release.apk",
+  "sha256": "27460295b82731b0f61b458c43f17fdf757ebdf4d6fa374b4eac4f5ba18bb769",
+  "fileSize": 4570912,
+  "publishedAt": "2026-12-16T20:56:03Z"
 }
